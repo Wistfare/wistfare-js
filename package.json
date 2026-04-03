@@ -1,0 +1,23 @@
+{
+  "name": "@wistfare/sdk",
+  "version": "0.1.0",
+  "description": "Wistfare Serverless GPU Platform SDK",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["wistfare", "serverless", "gpu", "ai", "ml"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
